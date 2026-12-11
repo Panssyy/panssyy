@@ -9,7 +9,6 @@
 
   ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
   ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
-  ![Layer7](https://img.shields.io/badge/Layer7-181717?style=flat-square&logo=github&logoColor=white)
 
 <hr>
 
