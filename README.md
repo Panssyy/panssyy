@@ -39,7 +39,7 @@ Hi! I'm a cybersecurity student who participates in various competitions and pro
 - 선린인터넷고등학교 소수전공 시스템 해킹 3기 수료
 - 선린인터넷고등학교 소수전공 정보보안 프로젝트 4기 수료
 
----
+<hr>
 
 <h3>Projects</h3>
 <h4>2026</h4>
@@ -47,9 +47,9 @@ Hi! I'm a cybersecurity student who participates in various competitions and pro
 - ipTIME 펌웨어 분석 및 취약점 연구
 - LLM 토큰 처리 로직 및 취약점 분석 (In Progress)
 
----
+<hr>
 
-<h3>💬 Contact & Links</h3>
+<h3>Contact & Links</h3>
 
 [![Velog](https://img.shields.io/badge/Velog-20C997?style=flat-square&logo=velog&logoColor=white)](https://velog.io/@junhoo04/posts)
 [![Dreamhack](https://img.shields.io/badge/Dreamhack-6B4EFF?style=flat-square&logoColor=white)](https://dreamhack.io/mypage)
