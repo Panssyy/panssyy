@@ -45,7 +45,7 @@ Hi! I'm a cybersecurity student who participates in various competitions and pro
 <h4>2026</h4>
 
 - CGI 기반 SOHO 공유기 펌웨어 및 취약점 분석
-- 로컬 LLM 환경을 활용한 토큰 처리 로직 및 취약점 분석 (In Progress..)
+- 로컬 LLM 환경을 활용한 토큰 처리 로직 및 취약점 분석 (In Progress)
 
 <hr>
 
