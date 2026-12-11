@@ -44,8 +44,8 @@ Hi! I'm a cybersecurity student who participates in various competitions and pro
 <h3>Projects</h3>
 <h4>2026</h4>
 
-- ipTIME 펌웨어 분석 및 취약점 연구
-- LLM 토큰 처리 로직 및 취약점 분석 (In Progress)
+- CGI 기반 SOHO 공유기 펌웨어 및 취약점 분석
+- 로컬 LLM 환경을 활용한 토큰 처리 로직 및 취약점 분석 <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/23f3/512.gif" width="20"> In Progress
 
 <hr>
 
