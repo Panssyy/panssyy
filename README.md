@@ -12,7 +12,7 @@
 
 <hr>
 
-Hi! I'm a cybersecurity student who participates in various competitions and projects, takes on new challenges, and continues to learn and grow. :)
+Hi! I'm a cybersecurity student who participates in various competitions and projects, takes on new challenges, and continues to learn and grow. 
 
 <hr>
 
