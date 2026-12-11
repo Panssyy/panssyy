@@ -1,5 +1,6 @@
 <h1><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">  Who am I?</h1>
-`Last Updated: 2026.12.11`
+
+*Last Updated: 2026.12.11*
 
 - **Name:** 유준호 (Junho Yoo, a.k.a Pansy)
 - **School:** 선린인터넷고등학교
