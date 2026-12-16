@@ -7,9 +7,6 @@
 - **Club:** Layer7 26th 
 - **Field:** PWN, Cybersecurity
 
-  ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-  ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
-
 <hr>
 
 Hi! I'm a cybersecurity student who participates in various competitions and projects, takes on new challenges, and continues to learn and grow. 
@@ -28,7 +25,8 @@ Hi! I'm a cybersecurity student who participates in various competitions and pro
 <h3>Awards</h3>
 <h4>2026</h4>
 
-- 제7회 JBU CTF - 우수상 
+- 제7회 JBU CTF - 우수상 수상 (안녕하신교 Team)
+- LISAthon2026 : ADAPT - 우수상 수상 (Linux Master가 뭐에요? Team)
 
 <hr>
 
